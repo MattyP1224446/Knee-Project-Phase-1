@@ -30,8 +30,8 @@ against lab motion capture (OptiTrack), using the public dataset from Guo et al.
 **The side view is far more accurate than the front view.** Squats were the best case
 (MAE 12.0°, r = 0.90), and fast or high-knee movements were the hardest.
 
-**Self-test:** I measured my own knee with the same method five times. The mean
-difference was **1.80°**, so the method is repeatable on a new person.
+**Self-test pilot:** I compared single-phone pose estimation against OpenCap on myself
+across five squat repetitions. The mean absolute difference at peak knee bend was **1.80°**.
 
 ![Figure 1](results/Figure_1_side_squat.png)
 ![Figure 2](results/Figure_2_mae_bar.png)
